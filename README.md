@@ -12,10 +12,13 @@ This template features a letter-number grid (A–F, 1–6), a label area, and a 
 It is made for permanent, fire-resistant, corrosion-resistant offline seed phrase storage.
 Inspired by the SeedSigner Docs 29×29 grid layout.
 
+![Preview Image](Preview.PNG)
+
 ## Files
 - `design.step`: Universal STEP file, compatible with most CAD software
 - `EngravingPattern.dxf`: Vector path for laser engraving (grid, labels, QR code)
-- `Preview.png`: Render preview image
+- `Grid 29x29 by Seed Signer.pdf`: Reference document, original inspiration grid from SeedSigner
+- `Preview.PNG`: Render preview image
 
 ## Machining Notes
 > These parameters must be sent to your fabricator; DXF files do not contain depth or finish info.
