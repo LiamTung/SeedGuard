@@ -10,10 +10,11 @@ Surface finish: Fine brushed matte
 
 This template features a letter-number grid (A–F, 1–6), a label area, and a QR code zone.
 It is made for permanent, fire-resistant, corrosion-resistant offline seed phrase storage.
+Inspired by the SeedSigner Docs 29×29 grid layout.
 
 ## Files
 - `design.step`: Universal STEP file, compatible with most CAD software
-- `EngravingPattern.DXF`: Vector path for laser engraving (grid, labels, QR code)
+- `EngravingPattern.dxf`: Vector path for laser engraving (grid, labels, QR code)
 - `Preview.png`: Render preview image
 
 ## Machining Notes
@@ -28,9 +29,13 @@ It is made for permanent, fire-resistant, corrosion-resistant offline seed phras
 2. CNC milling (Higher cost, better depth consistency, less thermal discoloration)
 > Wire EDM is NOT suitable for the fine grid engraving.
 
+## Author
+Designed by @LiamTung
+
 ## License
 MIT License
 You are free to modify, print, engrave, and share this design.
+See the LICENSE file for full license text.
 No warranty — use at your own risk for cryptocurrency backup.
 
 ## Warning
