@@ -8,8 +8,9 @@ Thickness: 5 mm
 Recommend Material: AISI 304/316L stainless steel | ASTM Grade 2 Titanium
 Surface finish: Fine brushed matte
 
-This template features a letter-number grid (A–F, 1–6), a label area, and a QR code zone.
+This template features a letter-number grid (A–F, 1–6), MFP (Master Fingerprinting) area, PPH (Pass Phrase) area, label area, and a QR code zone.
 It is made for permanent, fire-resistant, corrosion-resistant offline seed phrase storage.
+This design is for **24-word seed phrases only**, matching the standard used by most hardware wallets.
 Inspired by the SeedSigner Docs 29×29 grid layout.
 
 ![Preview Image](Preview.PNG)
@@ -24,8 +25,14 @@ Inspired by the SeedSigner Docs 29×29 grid layout.
 > These parameters must be sent to your fabricator; DXF files do not contain depth or finish info.
 - Engraving depth for grid, characters and QR code: 0.2 mm
 - Outer shape: 66×91 mm, rounded corners, 0.1 mm edge break
+- QR punch grid square size: 2.0 mm
 - Surface: Fine brushed finish (400 grit). Mirror polish is NOT recommended, it causes heavy reflection.
 - Do not use bitmap PNG for machining; PNG is for preview only.
+- Fire resistance and corrosion resistance depend entirely on the material and thickness you select.
+
+## Area Description
+- **MFP (Master Fingerprinting)**: Used to verify that your seed is correct. Black marker pen is recommended. This is optional data.
+- **PPH (Pass Phrase)**: Passphrase field. WARNING: Do NOT fill this in unless absolutely necessary. A passphrase is strongly recommended to be memorized only in your brain, not stored anywhere, including physical media.
 
 ## Manufacturing Options
 1. Laser engraving + laser cut (Recommended, lower cost, fast)
@@ -42,4 +49,5 @@ See the LICENSE file for full license text.
 No warranty — use at your own risk for cryptocurrency backup.
 
 ## Warning
-⚠️ This is a backup template. Keep your seed phrase secure, away from cameras and public view.
+ This is a backup template. Keep your seed phrase secure, away from cameras and public view.
+ Passphrases should ideally not be written down or stored physically.
