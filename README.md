@@ -1,4 +1,4 @@
-# Seed Guard, designed for marking
+# SeedGuard: Mnemonic Steel Plate for Use with SeedSigner
 ![Preview Image](Preview.PNG)
 ## Overview
 - Outer dimensions: 250 mm × 250 mm
