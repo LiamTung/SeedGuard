@@ -1,4 +1,4 @@
-# Stainless steel grid stencil for offline, durable backup of cryptographic seed phrases, designed for marking
+# Seed Guard, designed for marking
 ![Preview Image](Preview.PNG)
 ## Overview
 - Outer dimensions: 250 mm × 250 mm
