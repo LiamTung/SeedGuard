@@ -1,5 +1,7 @@
 # Seed Guard QR SEED PHRASE
 > Open source DXF for metal seed phrase backup plate, compatible with hardware wallets
+![Preview](./Preview.PNG)
+
 
 ## Introduction
 Seed Guard is an open-source metal seed phrase backup template designed for use with Seed Signer. It maps seed phrases into QR code grid positions. Seed phrases are permanently stored by punching indentations and filling with paint.
@@ -27,6 +29,7 @@ The plate is designed at 70×70 mm with a thickness of 5 mm, made from 304 stain
 3. Refer to the positions provided by Seed Signer, use a punch tool to create indentations at the corresponding grid cells
 4. Fill the punched indentations with a 0.7 mm paint marker for improved readability. Recommended marker: MP-100N
 5. Wipe excess paint from the plate surface to complete the offline seed backup
+![Punch Reference](./Punch.jpg)
 
 ## Features
 - Low cost compared to commercial metal seed plates
