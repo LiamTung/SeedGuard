@@ -1,4 +1,4 @@
-Language: [English](./README-en.md)  | [Deutsch](./README-de.md) | [Español](./README-es.md) | [Français](./README-fr.md) | [简体中文](./README.md) | [繁體中文](./README-zh-TW.md)
+Language: [English](./README.md)  | [Deutsch](./README-de.md) | [Español](./README-es.md) | [Français](./README-fr.md) | [简体中文](./README-zh.md) | [繁體中文](./README-TW.md)
 
 # Seed Phrase QR Steel Plate
 A 5 mm 316L stainless steel plate for seed phrase QR storage, designed for use with Seed Signer.
