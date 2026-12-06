@@ -1,45 +1,38 @@
-# Seed Guard QR SEED PHRASE
-> Open source DXF for metal seed phrase backup plate, compatible with hardware wallets
-![Preview](./Preview.PNG)
+Language: [English](./README-en.md)  | [Deutsch](./README-de.md) | [Español](./README-es.md) | [Français](./README-fr.md) | [简体中文](./README.md) | [繁體中文](./README-zh-TW.md)
 
+# Seed Phrase QR Steel Plate
+A 5 mm 316L stainless steel plate for seed phrase QR storage, designed for use with Seed Signer.
 
-## Introduction
-Seed Guard is an open-source metal seed phrase backup template designed for use with Seed Signer. It maps seed phrases into QR code grid positions. Seed phrases are permanently stored by punching indentations and filling with paint.
-The plate is designed at 70×70 mm with a thickness of 5 mm, made from 304 stainless steel or titanium. It provides excellent fire resistance and corrosion resistance. The standard 29×29 grid layout is compatible with Jade and Coldcard hardware wallets.
+## Instructions
+1. Clean the entire surface with isopropyl alcohol.
+2. Fill the corresponding modules of the **29×29 standard QR code exported from Seed Signer** using a black paint marker.
+3. Scan and confirm the QR code can be imported successfully by Seed Signer.
+4. After verification, use a center punch to indent each QR module.
+5. Refill the indentations with black paint marker.
 
-> IMPORTANT SECURITY WARNING: Your seed phrase represents full ownership of your assets. Machining, storage, photographing or sharing this plate carries the risk of losing funds. Do not upload photos of your finished plate online.
+> Critical: Always verify scan success before permanent punching. Punch distortion may break QR recognition.
 
-## File List
-- EngravingPattern.DXF
-- Preview.png
-- Punch.jpg
-- Gird 29x29 by Seed Signer.pdf
-- License
-- Readme.md
+## Project Files
+- `Core.DXF`: Plate outline file
 
-## Machining Parameters
-- Material: 70 × 70 mm, 5 mm thick, 304 stainless steel or titanium
-- Machining method: Laser engraver or UV machine for cold machining
-- Line width: 0.2 mm
-- Grid specification: 29 × 29 standard grid, compatible with Jade and Coldcard
+## Material & Process
+Dimensions: 85 × 85 × 5 mm, brushed 316L stainless steel.
 
-## Workflow
-1. Use Seed Signer to export your seed phrase as a QR position table and obtain coordinate markers such as A1, B3
-2. Use a laser or UV machine for cold machining to engrave the grid and coordinate labels onto the plate using ./Design.DXF
-3. Refer to the positions provided by Seed Signer, use a punch tool to create indentations at the corresponding grid cells
-4. Fill the punched indentations with a 0.7 mm paint marker for improved readability. Recommended marker: MP-100N
-5. Wipe excess paint from the plate surface to complete the offline seed backup
-![Punch Reference](./Punch.jpg)
+Why 316L instead of TC4 titanium:
+While TC4 has a higher melting point, it begins forming oxide layers around 400°C. In extreme residential fires near 700°C, porous and brittle oxide layers can form and destroy the surface pattern.
+316L performs far better in this scenario. Its solidus temperature is ~1371°C, which is practically unreachable in typical home fires, so the base plate will not melt.
+
+Recommended marking: MOPA fiber laser, in-focus black marking. Keep engraving shallow to avoid heavy re-melt layers that hurt scan reliability.
 
 ## Features
-- Low cost compared to commercial metal seed plates
-- Corrosion resistant and fire resistant for long-term offline storage
-- Standard 29×29 grid layout, natively compatible with Jade and Coldcard
-- Open-source DXF file. Users may machine, modify and redistribute the design
+1. Excellent corrosion resistance, resistant to rust under normal conditions.
+2. High melting point; home flashover fires generally cannot melt the substrate.
+3. Better pattern retention under fire exposure than TC4.
+4. Manageable weight.
+5. Compatible with Coldcard Q, Blockstream Jade, Foundation Passport, Onekey Pro 2, Krux, Specter DIY.
 
-## Security Notice (Required Reading)
-1. This project is only a physical backup carrier. No guarantee of asset security is provided. All risks are assumed by the user.
-2. Do not store photos containing your real seed positions on internet-connected devices.
-3. Perform machining in an offline environment. Store the finished plate physically isolated to prevent theft, photography or replication.
-4. Stainless steel and titanium improve disaster resistance but do not provide absolute protection against theft.
-5. Do not use this solution if you do not understand the operation of Seed Signer, Coldcard and Jade.
+## Warnings
+- This plate stores your seed phrase QR in plaintext. **Never work with or display it near any internet-connected device.**
+- Store separately from your Seed Signer, ideally in a different physical location.
+- This is not indestructible: local hotspots, sustained heat, smoke, and chemical exposure may still render the QR unreadable. Paint fill is organic and will carbonize in fire.
+- Maintain multiple offline backups; do not rely on this single plate.
